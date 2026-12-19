@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-10)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`ca977e3`](https://github.com/stdlib-js/stdlib/commit/ca977e3f896f44ac83149a864d33d123606ae8ca) - **refactor:** use `constants/float64/nan` in `stats/base/dists/hypergeometric/mode` [(#17685)](https://github.com/stdlib-js/stdlib/pull/17685) _(by Archit Mishra)_
 -   [`c52617d`](https://github.com/stdlib-js/stdlib/commit/c52617dcef8201e0b42666576f741ec124f840c9) - **bench:** refactor random number generation in `stats/base/dists/hypergeometric/mode` [(#17293)](https://github.com/stdlib-js/stdlib/pull/17293) _(by naman goyal)_
 -   [`a701380`](https://github.com/stdlib-js/stdlib/commit/a701380d67cfd5b1dbbad266a83ca2f5f4f9541b) - **test:** migrate `stats/base/dists/hypergeometric/mode` to ULP-based assertions [(#14991)](https://github.com/stdlib-js/stdlib/pull/14991) _(by Athan Reines)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -27,8 +28,9 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Archit Mishra
 -   Athan Reines
 -   Philipp Burckhardt
 -   Vishal Gaikwad
